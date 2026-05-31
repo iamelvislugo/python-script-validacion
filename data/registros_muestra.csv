@@ -1,0 +1,7 @@
+id,nombre,email
+1,Elvis Martinez,elvis@mail.com
+2,Usuario Invalido,invaliduser.com
+3,Saul Soto,saul@mail.com
+4,Ana Gomez,ana.gomez@domain
+5,Carlos Perez,carlos@empresa.org
+6,Registro Corrupto,bad_email_at_domain.net
